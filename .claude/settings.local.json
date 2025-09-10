@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda create:*)",
+      "Bash(mkdir:*)",
+      "Bash(conda activate:*)",
+      "Bash(pip install:*)",
+      "Bash(conda init:*)",
+      "Bash(C:UserstpdudAnaconda3Scriptsactivate.bat weather_agri)",
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(del fred_final_analysis.py)",
+      "Bash(rm:*)",
+      "Bash(mv:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
