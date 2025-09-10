@@ -20,7 +20,7 @@ from sklearn.metrics import r2_score
 from sklearn.preprocessing import StandardScaler
 
 # 부모 디렉터리에서 데이터 파서 import
-sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'data_collection'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'scripts'))
 from investing_parser import InvestingDataParser
 
 warnings.filterwarnings('ignore')
@@ -46,7 +46,7 @@ class WeatherCenteredLagAnalysis:
         for commodity in all_commodities:
             # 기상 데이터 확인
             try:
-                pattern = f"../../real_weather_{commodity}_*.csv"
+                pattern = f"../data/raw/real_weather_{commodity}_*.csv"
                 files = glob.glob(pattern)
                 if files:
                     weather_df = pd.read_csv(max(files))
@@ -103,7 +103,7 @@ class WeatherCenteredLagAnalysis:
         """지연 분석용 데이터 로드"""
         try:
             # 기상 데이터 (기준)
-            pattern = f"../../real_weather_{crop}_*.csv"
+            pattern = f"../data/raw/real_weather_{crop}_*.csv"
             files = glob.glob(pattern)
             if not files:
                 return pd.DataFrame(), pd.DataFrame()
