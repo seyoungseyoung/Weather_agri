@@ -29,7 +29,7 @@ class RealDataRidgeAnalysis:
     """실제 데이터 기반 Ridge 회귀 분석"""
     
     def __init__(self):
-        self.fred_api_key = "0fa167ee34762c56bf96172b21d44832"
+        self.fred_api_key = "YOUR_FRED_API_KEY_HERE"  # 개인 API 키 필요
         
         # FRED 시리즈 ID
         self.fred_series = {
